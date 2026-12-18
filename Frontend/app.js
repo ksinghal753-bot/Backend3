@@ -38,7 +38,7 @@ arr2.sayHello = () => {
 
 //Factory function
 //better way to create multiple persons
-function personMaker(name, age){
+/*function personMaker(name, age){
     const person = {
         name: name,
         age: age,
@@ -48,7 +48,22 @@ function personMaker(name, age){
     };
     return person;
 }
+*/
 
+//New operator -> Constructors (it doesn't return anything & start with capital letter)
+function Person(name, age){
+    this.name = name;
+    this.age = age;
+}
+Person.prototype.talk = function() {
+    console.log(`Hi, my name is ${this.name}`);
+};
+
+let p1 = new Person("adam", 20);
+let p2 = new Person("steve", 25);
+//p1.talk === p2.talk -> true, because talk is property of Person prototype
+p1.talk(); //property of person prototype
+p2.talk(); //property of person prototype
 
 
 
