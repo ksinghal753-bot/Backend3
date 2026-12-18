@@ -51,6 +51,7 @@ arr2.sayHello = () => {
 */
 
 //New operator -> Constructors (it doesn't return anything & start with capital letter)
+/*
 function Person(name, age){
     this.name = name;
     this.age = age;
@@ -64,6 +65,23 @@ let p2 = new Person("steve", 25);
 //p1.talk === p2.talk -> true, because talk is property of Person prototype
 p1.talk(); //property of person prototype
 p2.talk(); //property of person prototype
+*/
+
+//Class
+class Person {  
+    constructor(name, age){
+        this.name = name;
+        this.age = age;
+    }
+    talk() {
+        console.log(`Hi, my name is ${this.name}`);
+    }       
+}
+
+let p1 = new Person("adam", 20);
+let p2 = new Person("steve", 25);
+p1.talk();
+p2.talk();
 
 
 
