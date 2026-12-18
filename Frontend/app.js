@@ -36,6 +36,18 @@ arr2.sayHello = () => {
     console.log("Hello, I'm array");
 };
 
+//Factory function
+//better way to create multiple persons
+function personMaker(name, age){
+    const person = {
+        name: name,
+        age: age,
+        talk() {
+            console.log(`Hi, my name is ${this.name}`)
+        },
+    };
+    return person;
+}
 
 
 
